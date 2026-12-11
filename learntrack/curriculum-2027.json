@@ -1,0 +1,1562 @@
+[
+  {
+    "date": "2027-01-01",
+    "topic": "Regression — Project application",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Project application: Regression. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-02",
+    "topic": "Regression — Weekly assessment",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Weekly assessment: Regression. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-04",
+    "topic": "Regression — Concepts",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Concepts: Regression. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-05",
+    "topic": "Regression — Guided implementation",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Guided implementation: Regression. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-06",
+    "topic": "Regression — Independent practice",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Independent practice: Regression. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-07",
+    "topic": "Regression — Debugging and evaluation",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Debugging and evaluation: Regression. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-08",
+    "topic": "Classification — Project application",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Project application: Classification. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-09",
+    "topic": "Classification — Weekly assessment",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Weekly assessment: Classification. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-11",
+    "topic": "Classification — Concepts",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Concepts: Classification. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-12",
+    "topic": "Classification — Guided implementation",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Guided implementation: Classification. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-13",
+    "topic": "Classification — Independent practice",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Independent practice: Classification. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-14",
+    "topic": "Classification — Debugging and evaluation",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Debugging and evaluation: Classification. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-15",
+    "topic": "Clustering — Project application",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Project application: Clustering. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-16",
+    "topic": "Clustering — Weekly assessment",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Weekly assessment: Clustering. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-18",
+    "topic": "Clustering — Concepts",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Concepts: Clustering. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-19",
+    "topic": "Clustering — Guided implementation",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Guided implementation: Clustering. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-20",
+    "topic": "Clustering — Independent practice",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Independent practice: Clustering. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-21",
+    "topic": "Clustering — Debugging and evaluation",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Debugging and evaluation: Clustering. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-22",
+    "topic": "Preprocessing — Project application",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Project application: Preprocessing. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-23",
+    "topic": "Preprocessing — Weekly assessment",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Weekly assessment: Preprocessing. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-25",
+    "topic": "Preprocessing — Concepts",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Concepts: Preprocessing. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-26",
+    "topic": "Preprocessing — Guided implementation",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Guided implementation: Preprocessing. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-27",
+    "topic": "Preprocessing — Independent practice",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Independent practice: Preprocessing. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-28",
+    "topic": "Preprocessing — Debugging and evaluation",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Debugging and evaluation: Preprocessing. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-29",
+    "topic": "Feature selection — Project application",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Project application: Feature selection. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-01-30",
+    "topic": "Feature selection — Weekly assessment",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "exercise": "Weekly assessment: Feature selection. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-01",
+    "topic": "Cross-validation — Concepts",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Concepts: Cross-validation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-02",
+    "topic": "Cross-validation — Guided implementation",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Guided implementation: Cross-validation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-03",
+    "topic": "Cross-validation — Independent practice",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Independent practice: Cross-validation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-04",
+    "topic": "Cross-validation — Debugging and evaluation",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Debugging and evaluation: Cross-validation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-05",
+    "topic": "Cross-validation — Project application",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Project application: Cross-validation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-06",
+    "topic": "Cross-validation — Weekly assessment",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Weekly assessment: Cross-validation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-08",
+    "topic": "Hyperparameter tuning — Concepts",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Concepts: Hyperparameter tuning. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-09",
+    "topic": "Hyperparameter tuning — Guided implementation",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Guided implementation: Hyperparameter tuning. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-10",
+    "topic": "Hyperparameter tuning — Independent practice",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Independent practice: Hyperparameter tuning. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-11",
+    "topic": "Hyperparameter tuning — Debugging and evaluation",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Debugging and evaluation: Hyperparameter tuning. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-12",
+    "topic": "Hyperparameter tuning — Project application",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Project application: Hyperparameter tuning. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-13",
+    "topic": "Hyperparameter tuning — Weekly assessment",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Weekly assessment: Hyperparameter tuning. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-15",
+    "topic": "Ensembles — Concepts",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Concepts: Ensembles. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-16",
+    "topic": "Ensembles — Guided implementation",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Guided implementation: Ensembles. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-17",
+    "topic": "Ensembles — Independent practice",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Independent practice: Ensembles. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-18",
+    "topic": "Ensembles — Debugging and evaluation",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Debugging and evaluation: Ensembles. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-19",
+    "topic": "Ensembles — Project application",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Project application: Ensembles. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-20",
+    "topic": "Ensembles — Weekly assessment",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Weekly assessment: Ensembles. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-22",
+    "topic": "Class imbalance — Concepts",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Concepts: Class imbalance. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-23",
+    "topic": "Class imbalance — Guided implementation",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Guided implementation: Class imbalance. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-24",
+    "topic": "Class imbalance — Independent practice",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Independent practice: Class imbalance. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-25",
+    "topic": "Class imbalance — Debugging and evaluation",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Debugging and evaluation: Class imbalance. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-26",
+    "topic": "Class imbalance — Project application",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Project application: Class imbalance. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-02-27",
+    "topic": "Class imbalance — Weekly assessment",
+    "resource": "https://scikit-learn.org/stable/user_guide.html",
+    "exercise": "Weekly assessment: Class imbalance. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-01",
+    "topic": "Tensors — Concepts",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Concepts: Tensors. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-02",
+    "topic": "Tensors — Guided implementation",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Guided implementation: Tensors. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-03",
+    "topic": "Tensors — Independent practice",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Independent practice: Tensors. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-04",
+    "topic": "Tensors — Debugging and evaluation",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Debugging and evaluation: Tensors. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-05",
+    "topic": "Tensors — Project application",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Project application: Tensors. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-06",
+    "topic": "Tensors — Weekly assessment",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Weekly assessment: Tensors. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-08",
+    "topic": "Neural networks — Concepts",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Concepts: Neural networks. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-09",
+    "topic": "Neural networks — Guided implementation",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Guided implementation: Neural networks. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-10",
+    "topic": "Neural networks — Independent practice",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Independent practice: Neural networks. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-11",
+    "topic": "Neural networks — Debugging and evaluation",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Debugging and evaluation: Neural networks. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-12",
+    "topic": "Neural networks — Project application",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Project application: Neural networks. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-13",
+    "topic": "Neural networks — Weekly assessment",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Weekly assessment: Neural networks. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-15",
+    "topic": "Backpropagation — Concepts",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Concepts: Backpropagation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-16",
+    "topic": "Backpropagation — Guided implementation",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Guided implementation: Backpropagation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-17",
+    "topic": "Backpropagation — Independent practice",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Independent practice: Backpropagation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-18",
+    "topic": "Backpropagation — Debugging and evaluation",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Debugging and evaluation: Backpropagation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-19",
+    "topic": "Backpropagation — Project application",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Project application: Backpropagation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-20",
+    "topic": "Backpropagation — Weekly assessment",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Weekly assessment: Backpropagation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-22",
+    "topic": "Optimizers — Concepts",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Concepts: Optimizers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-23",
+    "topic": "Optimizers — Guided implementation",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Guided implementation: Optimizers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-24",
+    "topic": "Optimizers — Independent practice",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Independent practice: Optimizers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-25",
+    "topic": "Optimizers — Debugging and evaluation",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Debugging and evaluation: Optimizers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-26",
+    "topic": "Optimizers — Project application",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Project application: Optimizers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-27",
+    "topic": "Optimizers — Weekly assessment",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Weekly assessment: Optimizers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-29",
+    "topic": "Training loops — Concepts",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Concepts: Training loops. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-30",
+    "topic": "Training loops — Guided implementation",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Guided implementation: Training loops. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-03-31",
+    "topic": "Training loops — Independent practice",
+    "resource": "https://pytorch.org/tutorials/",
+    "exercise": "Independent practice: Training loops. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-01",
+    "topic": "Tokenization — Debugging and evaluation",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Debugging and evaluation: Tokenization. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-02",
+    "topic": "Tokenization — Project application",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Project application: Tokenization. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-03",
+    "topic": "Tokenization — Weekly assessment",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Weekly assessment: Tokenization. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-05",
+    "topic": "Tokenization — Concepts",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Concepts: Tokenization. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-06",
+    "topic": "Tokenization — Guided implementation",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Guided implementation: Tokenization. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-07",
+    "topic": "Tokenization — Independent practice",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Independent practice: Tokenization. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-08",
+    "topic": "Embeddings — Debugging and evaluation",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Debugging and evaluation: Embeddings. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-09",
+    "topic": "Embeddings — Project application",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Project application: Embeddings. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-10",
+    "topic": "Embeddings — Weekly assessment",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Weekly assessment: Embeddings. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-12",
+    "topic": "Embeddings — Concepts",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Concepts: Embeddings. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-13",
+    "topic": "Embeddings — Guided implementation",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Guided implementation: Embeddings. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-14",
+    "topic": "Embeddings — Independent practice",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Independent practice: Embeddings. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-15",
+    "topic": "Attention — Debugging and evaluation",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Debugging and evaluation: Attention. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-16",
+    "topic": "Attention — Project application",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Project application: Attention. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-17",
+    "topic": "Attention — Weekly assessment",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Weekly assessment: Attention. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-19",
+    "topic": "Attention — Concepts",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Concepts: Attention. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-20",
+    "topic": "Attention — Guided implementation",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Guided implementation: Attention. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-21",
+    "topic": "Attention — Independent practice",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Independent practice: Attention. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-22",
+    "topic": "Transformers — Debugging and evaluation",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Debugging and evaluation: Transformers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-23",
+    "topic": "Transformers — Project application",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Project application: Transformers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-24",
+    "topic": "Transformers — Weekly assessment",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Weekly assessment: Transformers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-26",
+    "topic": "Transformers — Concepts",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Concepts: Transformers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-27",
+    "topic": "Transformers — Guided implementation",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Guided implementation: Transformers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-28",
+    "topic": "Transformers — Independent practice",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Independent practice: Transformers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-29",
+    "topic": "Text classification — Debugging and evaluation",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Debugging and evaluation: Text classification. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-04-30",
+    "topic": "Text classification — Project application",
+    "resource": "https://huggingface.co/learn",
+    "exercise": "Project application: Text classification. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-01",
+    "topic": "Prompt design — Weekly assessment",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Weekly assessment: Prompt design. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-03",
+    "topic": "Prompt design — Concepts",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Concepts: Prompt design. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-04",
+    "topic": "Prompt design — Guided implementation",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Guided implementation: Prompt design. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-05",
+    "topic": "Prompt design — Independent practice",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Independent practice: Prompt design. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-06",
+    "topic": "Prompt design — Debugging and evaluation",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Debugging and evaluation: Prompt design. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-07",
+    "topic": "Prompt design — Project application",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Project application: Prompt design. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-08",
+    "topic": "Structured outputs — Weekly assessment",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Weekly assessment: Structured outputs. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-10",
+    "topic": "Structured outputs — Concepts",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Concepts: Structured outputs. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-11",
+    "topic": "Structured outputs — Guided implementation",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Guided implementation: Structured outputs. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-12",
+    "topic": "Structured outputs — Independent practice",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Independent practice: Structured outputs. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-13",
+    "topic": "Structured outputs — Debugging and evaluation",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Debugging and evaluation: Structured outputs. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-14",
+    "topic": "Structured outputs — Project application",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Project application: Structured outputs. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-15",
+    "topic": "Context management — Weekly assessment",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Weekly assessment: Context management. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-17",
+    "topic": "Context management — Concepts",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Concepts: Context management. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-18",
+    "topic": "Context management — Guided implementation",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Guided implementation: Context management. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-19",
+    "topic": "Context management — Independent practice",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Independent practice: Context management. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-20",
+    "topic": "Context management — Debugging and evaluation",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Debugging and evaluation: Context management. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-21",
+    "topic": "Context management — Project application",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Project application: Context management. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-22",
+    "topic": "Evaluation — Weekly assessment",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Weekly assessment: Evaluation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-24",
+    "topic": "Evaluation — Concepts",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Concepts: Evaluation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-25",
+    "topic": "Evaluation — Guided implementation",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Guided implementation: Evaluation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-26",
+    "topic": "Evaluation — Independent practice",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Independent practice: Evaluation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-27",
+    "topic": "Evaluation — Debugging and evaluation",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Debugging and evaluation: Evaluation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-28",
+    "topic": "Evaluation — Project application",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Project application: Evaluation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-29",
+    "topic": "Fine-tuning concepts — Weekly assessment",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Weekly assessment: Fine-tuning concepts. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-05-31",
+    "topic": "Fine-tuning concepts — Concepts",
+    "resource": "https://platform.openai.com/docs/",
+    "exercise": "Concepts: Fine-tuning concepts. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-01",
+    "topic": "Document chunking — Guided implementation",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Guided implementation: Document chunking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-02",
+    "topic": "Document chunking — Independent practice",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Independent practice: Document chunking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-03",
+    "topic": "Document chunking — Debugging and evaluation",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Debugging and evaluation: Document chunking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-04",
+    "topic": "Document chunking — Project application",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Project application: Document chunking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-05",
+    "topic": "Document chunking — Weekly assessment",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Weekly assessment: Document chunking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-07",
+    "topic": "Document chunking — Concepts",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Concepts: Document chunking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-08",
+    "topic": "Embedding search — Guided implementation",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Guided implementation: Embedding search. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-09",
+    "topic": "Embedding search — Independent practice",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Independent practice: Embedding search. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-10",
+    "topic": "Embedding search — Debugging and evaluation",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Debugging and evaluation: Embedding search. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-11",
+    "topic": "Embedding search — Project application",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Project application: Embedding search. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-12",
+    "topic": "Embedding search — Weekly assessment",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Weekly assessment: Embedding search. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-14",
+    "topic": "Embedding search — Concepts",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Concepts: Embedding search. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-15",
+    "topic": "Vector databases — Guided implementation",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Guided implementation: Vector databases. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-16",
+    "topic": "Vector databases — Independent practice",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Independent practice: Vector databases. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-17",
+    "topic": "Vector databases — Debugging and evaluation",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Debugging and evaluation: Vector databases. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-18",
+    "topic": "Vector databases — Project application",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Project application: Vector databases. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-19",
+    "topic": "Vector databases — Weekly assessment",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Weekly assessment: Vector databases. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-21",
+    "topic": "Vector databases — Concepts",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Concepts: Vector databases. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-22",
+    "topic": "Reranking — Guided implementation",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Guided implementation: Reranking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-23",
+    "topic": "Reranking — Independent practice",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Independent practice: Reranking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-24",
+    "topic": "Reranking — Debugging and evaluation",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Debugging and evaluation: Reranking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-25",
+    "topic": "Reranking — Project application",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Project application: Reranking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-26",
+    "topic": "Reranking — Weekly assessment",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Weekly assessment: Reranking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-28",
+    "topic": "Reranking — Concepts",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Concepts: Reranking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-29",
+    "topic": "Grounded answers — Guided implementation",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Guided implementation: Grounded answers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-06-30",
+    "topic": "Grounded answers — Independent practice",
+    "resource": "https://qdrant.tech/documentation/",
+    "exercise": "Independent practice: Grounded answers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-01",
+    "topic": "Tool calling — Debugging and evaluation",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Debugging and evaluation: Tool calling. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-02",
+    "topic": "Tool calling — Project application",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Project application: Tool calling. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-03",
+    "topic": "Tool calling — Weekly assessment",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Weekly assessment: Tool calling. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-05",
+    "topic": "Tool calling — Concepts",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Concepts: Tool calling. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-06",
+    "topic": "Tool calling — Guided implementation",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Guided implementation: Tool calling. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-07",
+    "topic": "Tool calling — Independent practice",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Independent practice: Tool calling. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-08",
+    "topic": "Agent state — Debugging and evaluation",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Debugging and evaluation: Agent state. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-09",
+    "topic": "Agent state — Project application",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Project application: Agent state. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-10",
+    "topic": "Agent state — Weekly assessment",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Weekly assessment: Agent state. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-12",
+    "topic": "Agent state — Concepts",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Concepts: Agent state. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-13",
+    "topic": "Agent state — Guided implementation",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Guided implementation: Agent state. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-14",
+    "topic": "Agent state — Independent practice",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Independent practice: Agent state. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-15",
+    "topic": "MCP — Debugging and evaluation",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Debugging and evaluation: MCP. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-16",
+    "topic": "MCP — Project application",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Project application: MCP. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-17",
+    "topic": "MCP — Weekly assessment",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Weekly assessment: MCP. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-19",
+    "topic": "MCP — Concepts",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Concepts: MCP. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-20",
+    "topic": "MCP — Guided implementation",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Guided implementation: MCP. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-21",
+    "topic": "MCP — Independent practice",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Independent practice: MCP. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-22",
+    "topic": "FastAPI — Debugging and evaluation",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Debugging and evaluation: FastAPI. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-23",
+    "topic": "FastAPI — Project application",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Project application: FastAPI. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-24",
+    "topic": "FastAPI — Weekly assessment",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Weekly assessment: FastAPI. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-26",
+    "topic": "FastAPI — Concepts",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Concepts: FastAPI. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-27",
+    "topic": "FastAPI — Guided implementation",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Guided implementation: FastAPI. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-28",
+    "topic": "FastAPI — Independent practice",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Independent practice: FastAPI. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-29",
+    "topic": "Agent evaluation — Debugging and evaluation",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Debugging and evaluation: Agent evaluation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-30",
+    "topic": "Agent evaluation — Project application",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Project application: Agent evaluation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-07-31",
+    "topic": "Agent evaluation — Weekly assessment",
+    "resource": "https://huggingface.co/learn/agents-course/",
+    "exercise": "Weekly assessment: Agent evaluation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-02",
+    "topic": "Containers — Concepts",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Concepts: Containers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-03",
+    "topic": "Containers — Guided implementation",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Guided implementation: Containers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-04",
+    "topic": "Containers — Independent practice",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Independent practice: Containers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-05",
+    "topic": "Containers — Debugging and evaluation",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Debugging and evaluation: Containers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-06",
+    "topic": "Containers — Project application",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Project application: Containers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-07",
+    "topic": "Containers — Weekly assessment",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Weekly assessment: Containers. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-09",
+    "topic": "AWS fundamentals — Concepts",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Concepts: AWS fundamentals. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-10",
+    "topic": "AWS fundamentals — Guided implementation",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Guided implementation: AWS fundamentals. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-11",
+    "topic": "AWS fundamentals — Independent practice",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Independent practice: AWS fundamentals. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-12",
+    "topic": "AWS fundamentals — Debugging and evaluation",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Debugging and evaluation: AWS fundamentals. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-13",
+    "topic": "AWS fundamentals — Project application",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Project application: AWS fundamentals. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-14",
+    "topic": "AWS fundamentals — Weekly assessment",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Weekly assessment: AWS fundamentals. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-16",
+    "topic": "CI/CD — Concepts",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Concepts: CI/CD. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-17",
+    "topic": "CI/CD — Guided implementation",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Guided implementation: CI/CD. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-18",
+    "topic": "CI/CD — Independent practice",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Independent practice: CI/CD. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-19",
+    "topic": "CI/CD — Debugging and evaluation",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Debugging and evaluation: CI/CD. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-20",
+    "topic": "CI/CD — Project application",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Project application: CI/CD. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-21",
+    "topic": "CI/CD — Weekly assessment",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Weekly assessment: CI/CD. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-23",
+    "topic": "Deployment — Concepts",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Concepts: Deployment. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-24",
+    "topic": "Deployment — Guided implementation",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Guided implementation: Deployment. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-25",
+    "topic": "Deployment — Independent practice",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Independent practice: Deployment. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-26",
+    "topic": "Deployment — Debugging and evaluation",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Debugging and evaluation: Deployment. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-27",
+    "topic": "Deployment — Project application",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Project application: Deployment. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-28",
+    "topic": "Deployment — Weekly assessment",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Weekly assessment: Deployment. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-30",
+    "topic": "Monitoring — Concepts",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Concepts: Monitoring. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-08-31",
+    "topic": "Monitoring — Guided implementation",
+    "resource": "https://docs.docker.com/get-started/",
+    "exercise": "Guided implementation: Monitoring. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-01",
+    "topic": "Experiment tracking — Independent practice",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Independent practice: Experiment tracking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-02",
+    "topic": "Experiment tracking — Debugging and evaluation",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Debugging and evaluation: Experiment tracking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-03",
+    "topic": "Experiment tracking — Project application",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Project application: Experiment tracking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-04",
+    "topic": "Experiment tracking — Weekly assessment",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Weekly assessment: Experiment tracking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-06",
+    "topic": "Experiment tracking — Concepts",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Concepts: Experiment tracking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-07",
+    "topic": "Experiment tracking — Guided implementation",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Guided implementation: Experiment tracking. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-08",
+    "topic": "Model registry — Independent practice",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Independent practice: Model registry. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-09",
+    "topic": "Model registry — Debugging and evaluation",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Debugging and evaluation: Model registry. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-10",
+    "topic": "Model registry — Project application",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Project application: Model registry. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-11",
+    "topic": "Model registry — Weekly assessment",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Weekly assessment: Model registry. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-13",
+    "topic": "Model registry — Concepts",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Concepts: Model registry. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-14",
+    "topic": "Model registry — Guided implementation",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Guided implementation: Model registry. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-15",
+    "topic": "Drift — Independent practice",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Independent practice: Drift. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-16",
+    "topic": "Drift — Debugging and evaluation",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Debugging and evaluation: Drift. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-17",
+    "topic": "Drift — Project application",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Project application: Drift. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-18",
+    "topic": "Drift — Weekly assessment",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Weekly assessment: Drift. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-20",
+    "topic": "Drift — Concepts",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Concepts: Drift. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-21",
+    "topic": "Drift — Guided implementation",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Guided implementation: Drift. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-22",
+    "topic": "LLM evaluation — Independent practice",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Independent practice: LLM evaluation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-23",
+    "topic": "LLM evaluation — Debugging and evaluation",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Debugging and evaluation: LLM evaluation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-24",
+    "topic": "LLM evaluation — Project application",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Project application: LLM evaluation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-25",
+    "topic": "LLM evaluation — Weekly assessment",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Weekly assessment: LLM evaluation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-27",
+    "topic": "LLM evaluation — Concepts",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Concepts: LLM evaluation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-28",
+    "topic": "LLM evaluation — Guided implementation",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Guided implementation: LLM evaluation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-29",
+    "topic": "Rollback — Independent practice",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Independent practice: Rollback. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-09-30",
+    "topic": "Rollback — Debugging and evaluation",
+    "resource": "https://mlflow.org/docs/latest/",
+    "exercise": "Debugging and evaluation: Rollback. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-01",
+    "topic": "Project documentation — Project application",
+    "resource": "https://skills.github.com/",
+    "exercise": "Project application: Project documentation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-02",
+    "topic": "Project documentation — Weekly assessment",
+    "resource": "https://skills.github.com/",
+    "exercise": "Weekly assessment: Project documentation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-04",
+    "topic": "Project documentation — Concepts",
+    "resource": "https://skills.github.com/",
+    "exercise": "Concepts: Project documentation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-05",
+    "topic": "Project documentation — Guided implementation",
+    "resource": "https://skills.github.com/",
+    "exercise": "Guided implementation: Project documentation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-06",
+    "topic": "Project documentation — Independent practice",
+    "resource": "https://skills.github.com/",
+    "exercise": "Independent practice: Project documentation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-07",
+    "topic": "Project documentation — Debugging and evaluation",
+    "resource": "https://skills.github.com/",
+    "exercise": "Debugging and evaluation: Project documentation. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-08",
+    "topic": "Coding interviews — Project application",
+    "resource": "https://skills.github.com/",
+    "exercise": "Project application: Coding interviews. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-09",
+    "topic": "Coding interviews — Weekly assessment",
+    "resource": "https://skills.github.com/",
+    "exercise": "Weekly assessment: Coding interviews. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-11",
+    "topic": "Coding interviews — Concepts",
+    "resource": "https://skills.github.com/",
+    "exercise": "Concepts: Coding interviews. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-12",
+    "topic": "Coding interviews — Guided implementation",
+    "resource": "https://skills.github.com/",
+    "exercise": "Guided implementation: Coding interviews. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-13",
+    "topic": "Coding interviews — Independent practice",
+    "resource": "https://skills.github.com/",
+    "exercise": "Independent practice: Coding interviews. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-14",
+    "topic": "Coding interviews — Debugging and evaluation",
+    "resource": "https://skills.github.com/",
+    "exercise": "Debugging and evaluation: Coding interviews. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-15",
+    "topic": "System design — Project application",
+    "resource": "https://skills.github.com/",
+    "exercise": "Project application: System design. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-16",
+    "topic": "System design — Weekly assessment",
+    "resource": "https://skills.github.com/",
+    "exercise": "Weekly assessment: System design. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-18",
+    "topic": "System design — Concepts",
+    "resource": "https://skills.github.com/",
+    "exercise": "Concepts: System design. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-19",
+    "topic": "System design — Guided implementation",
+    "resource": "https://skills.github.com/",
+    "exercise": "Guided implementation: System design. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-20",
+    "topic": "System design — Independent practice",
+    "resource": "https://skills.github.com/",
+    "exercise": "Independent practice: System design. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-21",
+    "topic": "System design — Debugging and evaluation",
+    "resource": "https://skills.github.com/",
+    "exercise": "Debugging and evaluation: System design. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-22",
+    "topic": "Portfolio testing — Project application",
+    "resource": "https://skills.github.com/",
+    "exercise": "Project application: Portfolio testing. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-23",
+    "topic": "Portfolio testing — Weekly assessment",
+    "resource": "https://skills.github.com/",
+    "exercise": "Weekly assessment: Portfolio testing. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-25",
+    "topic": "Portfolio testing — Concepts",
+    "resource": "https://skills.github.com/",
+    "exercise": "Concepts: Portfolio testing. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-26",
+    "topic": "Portfolio testing — Guided implementation",
+    "resource": "https://skills.github.com/",
+    "exercise": "Guided implementation: Portfolio testing. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-27",
+    "topic": "Portfolio testing — Independent practice",
+    "resource": "https://skills.github.com/",
+    "exercise": "Independent practice: Portfolio testing. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-28",
+    "topic": "Portfolio testing — Debugging and evaluation",
+    "resource": "https://skills.github.com/",
+    "exercise": "Debugging and evaluation: Portfolio testing. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-29",
+    "topic": "Applications — Project application",
+    "resource": "https://skills.github.com/",
+    "exercise": "Project application: Applications. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  },
+  {
+    "date": "2027-10-30",
+    "topic": "Applications — Weekly assessment",
+    "resource": "https://skills.github.com/",
+    "exercise": "Weekly assessment: Applications. Explain the concept, implement or evaluate a small example, and document findings using synthetic data where appropriate."
+  }
+]
