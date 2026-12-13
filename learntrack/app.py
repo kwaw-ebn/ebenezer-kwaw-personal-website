@@ -4,7 +4,7 @@ from flask import Flask, request, Response
 app = Flask(__name__)
 roadmap = [('Python, SQL, Git and Linux','https://cs50.harvard.edu/python/'),('Machine learning foundations','https://developers.google.com/machine-learning/crash-course'),('Advanced ML and SHAP','https://scikit-learn.org/stable/user_guide.html'),('Deep learning with PyTorch','https://pytorch.org/tutorials/'),('NLP and transformers','https://huggingface.co/learn'),('Generative AI and LLMs','https://platform.openai.com/docs/'),('RAG and vector databases','https://qdrant.tech/documentation/'),('Agents and FastAPI','https://fastapi.tiangolo.com/tutorial/'),('Cloud and Docker','https://docs.docker.com/get-started/'),('MLOps','https://mlflow.org/docs/latest/'),('Portfolio and interviews','https://skills.github.com/')]
 import psycopg
-from flask import redirect
+
 
 ORIGIN = 'https://kwaw-ebn.github.io'
 app.config['MAX_CONTENT_LENGTH'] = 1024
@@ -20,7 +20,8 @@ def secure(response):
 
 @app.get('/')
 def home():
-    return redirect(ORIGIN + '/ebenezer-kwaw-personal-website/learning/')
+    page = (Path(__file__).resolve().parent.parent / 'learning' / 'index.html').read_text(encoding='utf-8')
+    return page.replace('href="../', 'href="' + ORIGIN + '/ebenezer-kwaw-personal-website/').replace('href="/Ebenezer-', 'href="' + ORIGIN + '/Ebenezer-')
 
 def lessons():
     start = datetime.date(2026,12,14)
