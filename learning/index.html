@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>LearnTrack AI | Ebenezer Kwaw</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f7;color:#102f43;font:16px/1.6 system-ui}main,nav{width:min(94%,1000px);margin:auto}nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:22px 0;font-size:14px}nav b{margin-right:auto}a{color:#00675e;font-weight:600}nav a{text-decoration:none}section,details{background:white;padding:clamp(16px,4vw,36px);border:1px solid #dae5e6;border-radius:18px;margin:16px 0}section#gate{max-width:460px;margin:8vh auto;box-shadow:0 16px 48px #1234}small{color:#00736b;font-weight:700;letter-spacing:1px}h1,h2{margin:6px 0;line-height:1.25}button,input{font:inherit;padding:12px;border:1px solid #abc;border-radius:9px}button{cursor:pointer;background:#00695e;color:white;border:none;font-weight:600}form>*{display:block;width:100%;margin:10px 0}summary{cursor:pointer;font-weight:bold}label{cursor:pointer}input[type=checkbox]{width:20px;height:20px;accent-color:#00736b;vertical-align:middle}progress{width:100%;accent-color:#00736b}.row{padding:14px 0;border-top:1px solid #dde6e8;margin-top:10px}.row a{display:block;margin-left:30px}#notice{position:sticky;top:0;background:#fff4d7;padding:8px}#notice:empty{display:none}#logout{float:right}button:disabled{opacity:.65}footer{text-align:center;padding:24px}
+</style>
+<nav><b>Ebenezer Kwaw</b><a href="../">Home</a><a href="../#about">About</a><a href="../#expertise">Expertise</a><a href="../#impact">Impact</a><a href="/Ebenezer-Kwaw-portfolio/">Portfolio</a><a href="../innovation-lab/">Innovation Lab</a><a href="../insights/">Insights</a><a href="../#speaking">Speaking</a><a href="../#consultation">Consultation</a><a href="../#contact">Contact</a></nav>
+<main><section id="gate"><small>PRIVATE LEARNING PORTAL</small><h1>LearnTrack AI</h1><p>Sign in to view your study plan and track completed lessons.</p><form><input type="hidden" autocomplete="username" value="learner"><label for="pw">Password</label><input type="password" id="pw" required autocomplete="current-password"><button>Sign in</button></form><div role="status" id="status"></div></section>
+<div hidden id="board"><button id="logout">Sign out</button><small>LEARNTRACK AI</small><h1>My learning</h1><div id="notice" role="status"></div><section><small id="day"></small><h2 id="topic"></h2><p id="exercise"></p><div id="current"></div><p><a href="https://chatgpt.com/">ChatGPT</a> · <a href="https://calendar.google.com/">Calendar</a> · <a href="https://sakai.ug.edu.gh/">UG Sakai</a></p></section>
+<section><h2>Course progress</h2><progress aria-label="Course progress"></progress><div id="total"></div></section><div id="months"></div>
+<details><summary>Daily timetable · Ghana time</summary>Monday–Saturday<br>03:00–04:00 AI engineering<br>04:00–05:00 MSc lecture notes<br>05:00–06:00 Assignments and research<br>Sunday rest</details><details><summary>Roadmap through October 2027</summary><ol id="road"></ol></details></div></main><footer>Ebenezer Kwaw · LearnTrack AI</footer>
+<script>
+const $=s=>document.querySelector(s),api='https://learntrack-ai-kwaw.onrender.com/',form=$('form')
+fetch(api+'ready',{credentials:'omit'}).catch(()=>{})
+let auth
+async function call(data){
+ const r=await fetch(api+'progress',{credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(95000),headers:{Authorization:auth,...(data?{'Content-Type':'application/json'}:{})},method:data?'POST':'GET',body:JSON.stringify(data)})
+ if(!r.ok)throw Error(r.status===401?'password':'connection')
+ return data?null:r.json()
+}
+function add(parent,tag,text=''){let el=document.createElement(tag);el.textContent=text;parent.append(el);return el}
+function link(parent,url,title){if(/^https:\/\//.test(url)){let a=add(parent,'a',title);a.href=url;a.target='_blank';a.rel='noopener noreferrer'}}
+function display({lessons,completed,roadmap}){
+ const done=new Set(completed),groups=new Map(),now=new Date().toISOString().slice(0,10)
+ const today=lessons.find(x=>x.date===now),next=lessons.find(x=>x.date>now)
+ $('#day').textContent=now+' · GHANA'
+ $('#topic').textContent=today?.topic||(now<lessons[0].date?'Programme starts 14 December 2026':next?'Sunday rest':'Review your portfolio')
+ $('#exercise').textContent=today?.exercise||(next?'Up next · '+next.date+' · '+next.topic:'')
+ for(let id of ['#months','#road','#current'])$(id).replaceChildren()
+ function refresh(){
+ let count=lessons.filter(x=>done.has(x.date)).length
+ $('progress').max=lessons.length;$('progress').value=count
+ $('#total').textContent=count+' of '+lessons.length+' lessons complete · '+Math.round(100*count/lessons.length)+'%'
+ for(let g of groups.values())g.title.textContent=g.name+' · '+g.dates.filter(d=>done.has(d)).length+' / '+g.dates.length
+ }
+ function row(parent,x,title){
+ let div=add(parent,'div');div.className='row'
+ let label=add(div,'label'),box=add(label,'input');box.type='checkbox';box.checked=done.has(x.date);box.dataset.date=x.date;label.append(' '+title);link(div,x.resource,'Learning resource')
+ box.onchange=async()=>{
+ const value=box.checked,boxes=[...document.querySelectorAll('input[type=checkbox]')]
+ boxes.forEach(b=>b.disabled=true);$('#logout').disabled=true;$('#notice').textContent='Saving…'
+ try{await call({date:x.date,completed:value});if(value)done.add(x.date);else done.delete(x.date);refresh();$('#notice').textContent=''}
+ catch{$('#notice').textContent='Save could not be confirmed. Sign in again to check.'}
+ finally{boxes.forEach(b=>{b.checked=done.has(b.dataset.date);b.disabled=false});$('#logout').disabled=false}
+ }
+ }
+ if(today)row($('#current'),today,'Completed today')
+ for(let x of lessons){
+ let m=x.date.slice(0,7)
+ if(!groups.has(m)){let el=add($('#months'),'details');el.open=m===now.slice(0,7);groups.set(m,{el,title:add(el,'summary'),dates:[],name:new Date(m+'-01T00:00Z').toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'})})}
+ let g=groups.get(m);g.dates.push(x.date);row(g.el,x,x.date+' · '+x.topic)
+ }
+ roadmap.forEach(([t,u])=>link(add($('#road'),'li'),u,t));refresh()
+}
+form.onsubmit=async e=>{
+ e.preventDefault();form.querySelector('button').disabled=true
+ auth='Basic '+btoa(String.fromCharCode(...new TextEncoder().encode('learner:'+$('#pw').value)));form.reset()
+ $('#status').textContent='Signing in… The first connection may take about a minute.'
+ try{display(await call());$('#gate').hidden=true;$('#board').hidden=false;window.scrollTo(0,0)}
+ catch(err){auth=null;$('#status').textContent=err.message==='password'?'Incorrect password. Please try again.':'Could not load your progress. Please try again.'}
+ finally{form.querySelector('button').disabled=false}
+}
+$('#logout').onclick=()=>location.reload()
+window.addEventListener('pagehide',()=>{auth=null;$('#board').hidden=true;form.reset()})
+window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()})
+</script></html>
